@@ -2,7 +2,9 @@
 
 | Member | Roll no. |
 |---|---|
-| Binu | (roll number) |
+| BINI CHAND | 079BCT033 |
+| AASHARYA NEUPANE | 079BCT002 |
+| BINU SUWAL | 079BCT035 |
 
 Domain: team03.bct.lab
 VM1: 192.168.56.10 (web .20, mail .30)
